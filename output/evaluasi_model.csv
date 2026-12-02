@@ -1,0 +1,5 @@
+Model,MAPE (%),RMSE,MAE
+Simple (SES),2.11,433.3,346.74
+Holt (trend),0.83,139.18,134.81
+Holt damped,1.93,404.65,317.74
+Holt-Winters (musiman 12),1.26,221.82,204.74
