@@ -48,7 +48,7 @@ except Exception as e:
 months = list(y.index.strftime("%Y-%m-01"))
 default_split = "2026-01-01" if "2026-01-01" in months else months[int(len(months) * 0.8)]
 split = st.sidebar.select_slider(
-    "Awal data uji", options=months[12:-2], value=default_split if default_split in months[12:-2] else months[12:-2][-1],
+    "Awal data uji", options=months[24:-2], value=default_split if default_split in months[24:-2] else months[24:-2][-1],
     help="Data sebelum tanggal ini = data latih. Setelahnya = data uji.",
 )
 horizon = st.sidebar.slider("Prediksi ke depan (bulan)", 1, 12, 6)
